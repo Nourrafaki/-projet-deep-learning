@@ -1,0 +1,28 @@
+# ============================================================
+# Dépendances du projet Deep Learning - EMSI Casablanca 2025-2026
+# ============================================================
+
+# Deep Learning Framework (déjà installés : 2.11.0+cpu)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Calcul scientifique (numpy 2.4.3, pandas 3.0.2 déjà installés)
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Visualisation (matplotlib 3.10.8, seaborn 0.13.2 déjà installés)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Notebook (jupyter déjà installé)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Traitement du texte
+# Note: torchtext non compatible Python 3.14 - traitement texte manuel avec nltk
+nltk>=3.8.0
+
+# Utilitaires (tqdm 4.67.3 déjà installé)
+tqdm>=4.65.0
