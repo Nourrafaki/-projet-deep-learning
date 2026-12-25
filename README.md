@@ -9,7 +9,7 @@ Core deep learning architectures implemented and compared in PyTorch, with key o
 | Part | Task | Data | Result |
 |---|---|---|---|
 | CNN | Digit classification | MNIST, 10,000 test images | **99.09%** test accuracy (LeNet-5, 44,774 parameters) |
-| MLP | Tumour classification | Breast Cancer Wisconsin, 86 test samples | 92% to 97% test accuracy depending on the run |
+| MLP | Tumour classification | Breast Cancer Wisconsin, 86 test samples | about 92% to 99% test accuracy depending on the run |
 | Convolution by hand | Match PyTorch | One image, Sobel filter | Maximum difference below 0.000001 |
 | RNN / LSTM / GRU | Sentiment classification | **Synthetic** reviews | LSTM and GRU converge faster and more steadily than a simple RNN |
 | Seq2Seq | French to English | 50 sentence pairs | Teaching demo, no meaningful score |
