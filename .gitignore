@@ -6,3 +6,6 @@ __pycache__/
 dist/
 build/
 .DS_Store
+
+# Dataset telecharge automatiquement par torchvision
+partie2_cnn/data/
